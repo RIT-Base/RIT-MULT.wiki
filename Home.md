@@ -47,3 +47,7 @@ Kalo kamu ikut kontribusi di projek ini:
 - Kamu belajar hal serius (API, modular design, deployment).
 - Kamu punya karya nyata (tools kamu dipake orang lain).
 - Kamu bisa pamer (tapi bagusnya jangan, nanti Tuhan marah /ᐠ - ˕ -マ)
+
+---
+
+[Lanjut ke Guide](https://github.com/RIT-Base/RIT-MULT/wiki/Guide)
