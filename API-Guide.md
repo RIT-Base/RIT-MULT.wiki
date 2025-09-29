@@ -136,22 +136,30 @@ pip freeze > requirements.txt
 
 ## 11. Troubleshooting (FAQ)
 **Q: Error** `ModuleNotFoundError: No module named ...`
+
 A: Pastikan venv aktif dan `pip install -r requirements.txt` sudah dijalankan.
 
 **Q: Error** `Address already in use`
+
 A: Server sebelumnya masih jalan -> matikan dulu (Ctrl+C), atau ganti port:
+
 ```bash
 uvicorn masin:app --reload --port 8001
 ```
 
 ## 12. Pull Request
 1. Commit perubahanmu:
+
 Bisa lewat CLI.
+
 ```bash
 git add .
 git commit -m "Add reverse text tool"
 git push origin feature/reverse_text
 ```
+
 Atau lewat VsCode source control (GUI).
+
 2. Buka Github -> buat Pull Request ke branch `main`
+
 3. Tunggu review, lalu merge!
